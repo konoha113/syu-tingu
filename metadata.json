@@ -1,0 +1,6 @@
+{
+  "name": "Shooting Game",
+  "description": "A simple, highly polished arcade-style space shooting game with power-ups, particle explosions, synthesized retro sound effects, and a local leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
